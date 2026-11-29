@@ -151,18 +151,16 @@ The hosted documentation covers Yii 22.0. If it does not match the installed rev
 [![Built with Codex](https://img.shields.io/badge/Built%20with-Codex-10A37F.svg?style=for-the-badge&logo=openaigym&logoColor=white)](https://openai.com/codex)
 [![Reviewed by CodeRabbit](https://img.shields.io/badge/Reviewed%20by-CodeRabbit-FF570A.svg?style=for-the-badge&logo=coderabbit&logoColor=white)](https://www.coderabbit.ai)
 
-## Special thanks
-
-This extension was created by Wanderson Bragança and hosted at
-[wbraganca/yii2-dynamicform](https://github.com/wbraganca/yii2-dynamicform). We thank him for his work; for continuity
-and maintenance we have moved a copy here and preserve his identity throughout the code he wrote.
-
 ## Our social networks
 
 [![Follow on X](https://img.shields.io/badge/-Follow%20on%20X-1DA1F2.svg?style=for-the-badge&logo=x&logoColor=white&labelColor=000000)](https://x.com/Terabytesoftw)
 [![Follow on Facebook](https://img.shields.io/badge/-Follow%20on%20Facebook-1877F2.svg?style=for-the-badge&logo=facebook&logoColor=white&labelColor=000000)](https://www.facebook.com/wilmer.arambula.9)
 [![Join our Subreddit](https://img.shields.io/badge/-Join%20our%20Subreddit-FF4500.svg?style=for-the-badge&logo=reddit&logoColor=white&labelColor=000000)](https://www.reddit.com/r/Yii2/)
 [![Join on Telegram](https://img.shields.io/badge/-Join%20on%20Telegram-26A5E4.svg?style=for-the-badge&logo=telegram&logoColor=white&labelColor=000000)](https://t.me/yii_framework_in_english)
+
+## Credits
+
+Inspired by [`wbraganca/yii2-dynamicform`](https://github.com/wbraganca/yii2-dynamicform) by Wanderson Bragança.
 
 ## License
 

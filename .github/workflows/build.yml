@@ -17,26 +17,26 @@ permissions:
 
 jobs:
   testo:
+    name: Testo tests with Yii ${{ matrix.yii }}.
+    strategy:
+      fail-fast: false
+      matrix:
+        yii: ["2.0.x", "22.0.x-dev"]
+        # Yii 22 requires the matching Bootstrap 5 development branch.
+        include:
+          - yii: "2.0.x"
+            composer-command: update
+          - yii: "22.0.x-dev"
+            composer-command: require yiisoft/yii2:22.0.x-dev yiisoft/yii2-bootstrap5:22.x-dev
     uses: yii2-framework/actions/.github/workflows/testo.yml@1a1132f393d2572abaf9cc1fe75c5c86fce8c211 # v2.0.8
-    secrets:
-      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
     with:
-      concurrency-group: testo-${{ github.workflow }}-${{ github.ref }}
+      composer-command: ${{ matrix.composer-command }}
+      concurrency-group: testo-${{ matrix.yii }}-${{ github.workflow }}-${{ github.ref }}
       extensions: runkit7, sodium
       ignore-platform-reqs-php-version: "[8.6]"
       php-version: "[8.3, 8.4, 8.5, 8.6]"
-
-  testo-compatibility:
-    uses: yii2-framework/actions/.github/workflows/testo.yml@1a1132f393d2572abaf9cc1fe75c5c86fce8c211 # v2.0.8
     secrets:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
-    with:
-      # The released yiisoft/yii2-bootstrap5 lines require yiisoft/yii2 ^2.0; its `22` branch is the Yii 22 line.
-      composer-command: require yiisoft/yii2:22.0.x-dev yiisoft/yii2-bootstrap5:22.x-dev
-      concurrency-group: testo-compatibility-${{ github.workflow }}-${{ github.ref }}
-      extensions: runkit7, sodium
-      ignore-platform-reqs-php-version: "[8.6]"
-      php-version: "[8.3, 8.4, 8.5, 8.6]"
 
   testo-crawler:
     uses: yii2-framework/actions/.github/workflows/testo.yml@1a1132f393d2572abaf9cc1fe75c5c86fce8c211 # v2.0.8
