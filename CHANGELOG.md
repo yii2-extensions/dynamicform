@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci: update shared workflows and add PHP `8.6` to the test matrix.
 - ci: use the shared quality and security defaults and remove the local lint configuration files and their Composer scripts.
 - ci: update reusable workflows to yii2-framework/actions `v2.0.8` and use the bundled quality defaults.
+- ci: run both supported Yii lines in a single build matrix.
 
 ## 2.0.0 November 10, 2026
 
