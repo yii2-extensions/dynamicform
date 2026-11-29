@@ -13,7 +13,7 @@
 ## Installation
 
 ```bash
-composer require --prefer-dist yii2-extensions/dynamicform:^2.0
+composer require --prefer-dist yii2-extensions/dynamicform:^3.0
 ```
 
 ## Assets

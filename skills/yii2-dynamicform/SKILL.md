@@ -34,7 +34,7 @@ plugin `src/assets/yii2-dynamic-form.js` and the changelog, and report the gap.
 
 The package requires PHP 8.3 or higher with `dom`, `yiisoft/yii2` `^2.0.55 || ^22.0` and Symfony `css-selector` and
 `dom-crawler` 6.4 or 7.x. The Yii 22 line needs an explicit `yiisoft/yii2:22.0.x-dev` requirement in the application.
-Install with `composer require yii2-extensions/dynamicform:^2.0`.
+Install with `composer require yii2-extensions/dynamicform:^3.0`.
 
 `DynamicFormAsset` depends on `yii\web\JqueryAsset` and `yii\widgets\ActiveFormAsset`. On Yii 22, also install
 `yiisoft/yii2-jquery:dev-master` and register `\yii\jquery\Bootstrap::class` in the application's `bootstrap` list;
