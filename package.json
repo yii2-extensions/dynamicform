@@ -26,7 +26,7 @@
     "eslint": "^10.15.0",
     "jquery": "3.8.0",
     "jsdom": "^31.0.1",
-    "select2": "4.1.0",
+    "select2": "4.1.1",
     "terser": "^5.51.4",
     "tom-select": "2.7.0",
     "vitest": "^5.1.0"
