@@ -53,7 +53,7 @@
         "php-forge/coding-standard": "^0.3",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-strict-rules": "^2.0.3",
-        "select2/select2": "4.1.0",
+        "select2/select2": "4.2.0",
         "testo/bridge-infection": "^0.1.9",
         "testo/testo": "^0.10.56",
         "yii2-extensions/phpstan": "^0.6.0",
