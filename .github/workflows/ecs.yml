@@ -26,7 +26,7 @@ jobs:
             composer-command: update
           - yii: "22.0.x-dev"
             composer-command: require yiisoft/yii2:22.0.x-dev yiisoft/yii2-bootstrap5:22.x-dev
-    uses: yii2-framework/actions/.github/workflows/ecs.yml@1a1132f393d2572abaf9cc1fe75c5c86fce8c211 # v2.0.8
+    uses: yii2-framework/actions/.github/workflows/ecs.yml@613aac3ef696089ef37d75efe53132de2436daf9 # v2.0.9
     with:
       composer-command: ${{ matrix.composer-command }}
       concurrency-group: ecs-${{ matrix.yii }}-${{ github.workflow }}-${{ github.ref }}
